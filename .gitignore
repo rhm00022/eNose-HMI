@@ -1,0 +1,21 @@
+# PlatformIO
+.pio/
+
+# Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Copias de seguridad
+backup_drivers/
+
+# Credenciales
+.env
+secrets.h
